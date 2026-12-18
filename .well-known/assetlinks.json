@@ -1,1 +1,9 @@
 
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cheiwchanpu.twa",
+        "sha256_cert_fingerprints": ["29:ED:0B:78:15:5B:08:83:66:8B:8D:74:50:95:01:E7:F8:91:A4:5D:C1:75:E3:65:10:00:62:B0:FC:D9:BA:C8"]
+      }
+    }]
